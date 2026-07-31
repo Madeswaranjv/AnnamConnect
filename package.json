@@ -1,0 +1,8 @@
+{
+  "name": "annam-connect-workspace",
+  "private": true,
+  "scripts": {
+    "seed": "node server/scripts/seedMockData.js",
+    "seed:reset": "node server/scripts/seedMockData.js --reset"
+  }
+}
